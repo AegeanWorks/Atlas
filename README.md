@@ -1,7 +1,5 @@
 # Atlas 0.30.4
 
-[![AIKit Integrated](https://img.shields.io/badge/AIKit-integrated-6f42c1)](https://github.com/AegeanWorks/AIKit)
-
 <!-- aegean:media:start -->
 <p align="center"><img src="assets/social-preview.png" alt="Atlas — turn any learning material into explorable visual knowledge" width="720"></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-AL--1.1-2f9e44" alt="License"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
