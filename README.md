@@ -4,11 +4,13 @@
 
 <!-- aegean:media:start -->
 <p align="center"><img src="assets/social-preview.png" alt="Atlas — turn any learning material into explorable visual knowledge" width="720"></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-AL--1.1-2f9e44" alt="License"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
 <!-- aegean:media:end -->
 
 **An interactive visual knowledge platform for learning material — easy drag-and-drop.**
+> **Archived**: Used only as a testbed for AIKit; may contain bugs, be incomplete or non-functional, and is no longer maintained (archived 2026-11-19). This project is read-only; its GitHub repository is archived.
 
-> **Archived**: Abandoned; used only as a testbed for AIKit. May contain bugs, be incomplete or non-functional, and is no longer maintained. (archived 2026-11-19). This project is read-only; its GitHub repository is archived.
+
 
 Drop any learning material — PDF, video, image, book (EPUB), text, or link.
 Let multimodal AI understand it. Select an individual structure. Explore its
